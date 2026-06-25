@@ -1,0 +1,5 @@
+BasedOnStyle: LLVM
+AllowShortFunctionsOnASingleLine: None
+IndentWidth: 4
+ColumnsLimit: 0
+UseTab: Never
